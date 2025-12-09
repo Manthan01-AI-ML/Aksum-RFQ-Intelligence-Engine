@@ -1,0 +1,39 @@
+{
+  "sample_rfqs": [
+    {
+      "id": "RFQ001",
+      "text": "Dear Sir/Madam,\n\nWe require 150 MT of Fe500D TMT bars for our residential construction project in Ghaziabad. Delivery needed within 10 days. We can offer 30 days credit payment.\n\nPlease send your best quotation.\n\nThanks,\nRahul Sharma\nABC Constructions",
+      "expected_material": "tmt",
+      "expected_location": "Ghaziabad",
+      "expected_quantity": 150
+    },
+    {
+      "id": "RFQ002", 
+      "text": "Urgent requirement for cement.\n\nQuantity: 500 MT OPC 53 grade\nDelivery location: Pune\nTimeline: Within 1 week\nPayment: Advance payment possible\n\nContact: procurement@xyzbuilders.com",
+      "expected_material": "cement",
+      "expected_location": "Pune",
+      "expected_quantity": 500
+    },
+    {
+      "id": "RFQ003",
+      "text": "Hello,\n\nWe are looking for HDPE polymer granules for our pipe manufacturing unit in Ahmedabad.\n\nRequirement: 25 MT\nGrade: HDPE PE100\nDelivery: 15 days\nCredit: 45 days\n\nRegards,\nPlastic Industries Ltd",
+      "expected_material": "polymer",
+      "expected_location": "Ahmedabad",
+      "expected_quantity": 25
+    },
+    {
+      "id": "RFQ004",
+      "text": "RFQ for TMT Steel Bars\n\nProject: Highway construction\nLocation: Bangalore\nMaterial: Fe550D TMT Bars\nQuantity: 200 MT\nDelivery schedule: 50 MT per week for 4 weeks\nPayment terms: 15 days from delivery\n\nPlease confirm availability and share rates.",
+      "expected_material": "tmt",
+      "expected_location": "Bangalore",
+      "expected_quantity": 200
+    },
+    {
+      "id": "RFQ005",
+      "text": "We need stainless steel sheets SS304 grade.\n\nQty: 10 MT\nThickness: 2mm and 3mm\nLocation: Mumbai\nDelivery: ASAP\n\nUrgent requirement. Please call back.",
+      "expected_material": "stainless",
+      "expected_location": "Mumbai",
+      "expected_quantity": 10
+    }
+  ]
+}
